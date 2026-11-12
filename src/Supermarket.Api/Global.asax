@@ -1,0 +1,1 @@
+<%@ Application Codebehind="Global.asax.cs" Inherits="Supermarket.Api.WebApiApplication" Language="C#" %>
