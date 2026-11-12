@@ -13,7 +13,7 @@ namespace Supermarket.Api.Models {
  public class CartLine { public long ProductId { get; set; } public decimal Quantity { get; set; } }
  public class VoidRequest { public string Reason { get; set; } }
  public class ReturnRequest { public string Reason { get; set; } public List<CartLine> Items { get; set; } }
- public class UserRequest { public string EmployeeCode { get; set; } public string FullName { get; set; } public string Phone { get; set; } public string Email { get; set; } public string Username { get; set; } public string Password { get; set; } public int RoleId { get; set; } }
+ public class UserRequest { public string EmployeeCode { get; set; } public string FullName { get; set; } public string Phone { get; set; } public string Email { get; set; } public string Username { get; set; } public string Password { get; set; } public int RoleId { get; set; } public string RoleCode { get; set; } }
  public class CustomerRequest { public string CustomerCode { get; set; } public string FullName { get; set; } public string Phone { get; set; } public string Email { get; set; } }
  public class PromotionRequest { public string Code { get; set; } public string Name { get; set; } public decimal DiscountPercent { get; set; } public DateTime StartsAt { get; set; } public DateTime EndsAt { get; set; } }
 }
