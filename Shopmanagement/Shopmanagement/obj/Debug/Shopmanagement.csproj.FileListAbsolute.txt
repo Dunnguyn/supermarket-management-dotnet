@@ -1,0 +1,11 @@
+C:\Users\Admin\Downloads\.NET\Shopmanagement\Shopmanagement\bin\Debug\Shopmanagement.exe.config
+C:\Users\Admin\Downloads\.NET\Shopmanagement\Shopmanagement\bin\Debug\Shopmanagement.exe
+C:\Users\Admin\Downloads\.NET\Shopmanagement\Shopmanagement\bin\Debug\Shopmanagement.pdb
+C:\Users\Admin\Downloads\.NET\Shopmanagement\Shopmanagement\obj\Debug\Shopmanagement.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\.NET\Shopmanagement\Shopmanagement\obj\Debug\Shopmanagement.Properties.Resources.resources
+C:\Users\Admin\Downloads\.NET\Shopmanagement\Shopmanagement\obj\Debug\Shopmanagement.csproj.GenerateResource.cache
+C:\Users\Admin\Downloads\.NET\Shopmanagement\Shopmanagement\obj\Debug\Shopmanagement.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\.NET\Shopmanagement\Shopmanagement\obj\Debug\Shopmanagement.exe
+C:\Users\Admin\Downloads\.NET\Shopmanagement\Shopmanagement\obj\Debug\Shopmanagement.pdb
+C:\Users\Admin\Downloads\.NET\Shopmanagement\Shopmanagement\obj\Debug\Shopmanagement.login.resources
+C:\Users\Admin\Downloads\.NET\Shopmanagement\Shopmanagement\obj\Debug\Shopmanagement.Dashboard.resources
