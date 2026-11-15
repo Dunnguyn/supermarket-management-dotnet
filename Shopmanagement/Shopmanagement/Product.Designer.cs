@@ -4,10 +4,10 @@
     {
         private System.ComponentModel.IContainer components = null;
         private System.Windows.Forms.Panel pnlSidebar, pnlTopBar, pnlMain, pnlSidebarFooter;
-        private System.Windows.Forms.Label lblBrand, lblBrandSub, lblDashboard, lblPOS, lblProducts, lblInventory, lblSuppliers, lblSales, lblUsers, lblSystem, lblSidebarAvatar, lblSidebarUser, lblSidebarRole;
+        private System.Windows.Forms.Label lblBrand, lblBrandSub, lblDashboard, lblPOS, lblProducts, lblSuppliers, lblSales, lblUsers, lblSystem, lblSidebarAvatar, lblSidebarUser, lblSidebarRole;
         private System.Windows.Forms.Label lblBreadcrumb, lblTopTitle, lblTopAvatar, lblTopUser, lblTopRole, lblTopArrow, lblProductTotal, lblLowStockTotal;
         private System.Windows.Forms.TextBox txtGlobalSearch;
-        private System.Windows.Forms.Button btnHelp, btnBell, btnFloatingHelp;
+        private System.Windows.Forms.Button btnBell, btnFloatingHelp;
 
         protected override void Dispose(bool disposing)
         {
@@ -29,7 +29,6 @@
             this.lblSales = new System.Windows.Forms.Label();
             this.lblManagement = new System.Windows.Forms.Label();
             this.lblSuppliers = new System.Windows.Forms.Label();
-            this.lblInventory = new System.Windows.Forms.Label();
             this.lblProducts = new System.Windows.Forms.Label();
             this.lblOperations = new System.Windows.Forms.Label();
             this.lblPOS = new System.Windows.Forms.Label();
@@ -40,7 +39,6 @@
             this.lblBreadcrumb = new System.Windows.Forms.Label();
             this.lblTopTitle = new System.Windows.Forms.Label();
             this.txtGlobalSearch = new System.Windows.Forms.TextBox();
-            this.btnHelp = new System.Windows.Forms.Button();
             this.btnBell = new System.Windows.Forms.Button();
             this.lblTopAvatar = new System.Windows.Forms.Label();
             this.lblTopUser = new System.Windows.Forms.Label();
@@ -98,7 +96,6 @@
             this.pnlSidebar.Controls.Add(this.lblSales);
             this.pnlSidebar.Controls.Add(this.lblManagement);
             this.pnlSidebar.Controls.Add(this.lblSuppliers);
-            this.pnlSidebar.Controls.Add(this.lblInventory);
             this.pnlSidebar.Controls.Add(this.lblProducts);
             this.pnlSidebar.Controls.Add(this.lblOperations);
             this.pnlSidebar.Controls.Add(this.lblPOS);
@@ -224,15 +221,6 @@
             this.lblSuppliers.TabIndex = 8;
             this.lblSuppliers.Text = "▣   Suppliers";
             // 
-            // lblInventory
-            // 
-            this.lblInventory.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(232)))), ((int)(((byte)(225)))));
-            this.lblInventory.Location = new System.Drawing.Point(15, 180);
-            this.lblInventory.Name = "lblInventory";
-            this.lblInventory.Size = new System.Drawing.Size(141, 28);
-            this.lblInventory.TabIndex = 10;
-            this.lblInventory.Text = "▱   Inventory";
-            // 
             // lblProducts
             // 
             this.lblProducts.BackColor = System.Drawing.Color.Transparent;
@@ -301,7 +289,6 @@
             this.pnlTopBar.Controls.Add(this.lblBreadcrumb);
             this.pnlTopBar.Controls.Add(this.lblTopTitle);
             this.pnlTopBar.Controls.Add(this.txtGlobalSearch);
-            this.pnlTopBar.Controls.Add(this.btnHelp);
             this.pnlTopBar.Controls.Add(this.btnBell);
             this.pnlTopBar.Controls.Add(this.lblTopAvatar);
             this.pnlTopBar.Controls.Add(this.lblTopUser);
@@ -347,16 +334,6 @@
             this.txtGlobalSearch.Size = new System.Drawing.Size(178, 22);
             this.txtGlobalSearch.TabIndex = 2;
             this.txtGlobalSearch.Text = "⌕  Search anything...";
-            // 
-            // btnHelp
-            // 
-            this.btnHelp.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(228)))), ((int)(((byte)(223)))));
-            this.btnHelp.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnHelp.Location = new System.Drawing.Point(1090, 13);
-            this.btnHelp.Name = "btnHelp";
-            this.btnHelp.Size = new System.Drawing.Size(27, 27);
-            this.btnHelp.TabIndex = 3;
-            this.btnHelp.Text = "?";
             // 
             // btnBell
             // 
