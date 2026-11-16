@@ -217,7 +217,6 @@
   <ItemGroup>
     <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
   </ItemGroup>
-  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <ItemGroup>
     <Content Include="Reports\ProductsReport.rpt">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
@@ -231,4 +230,5 @@
     <Content Include="Reports\Users.rpt">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
-  </ItemGroup></Project>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" /></Project>

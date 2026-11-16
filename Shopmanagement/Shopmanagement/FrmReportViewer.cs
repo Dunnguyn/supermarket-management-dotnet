@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Data;
 using System.IO;
 using System.Windows.Forms;
@@ -40,9 +40,8 @@ namespace Shopmanagement
             if (!File.Exists(path))
             {
                 MessageBox.Show(
-                    "Chưa có file báo cáo:\n" + path +
-                    "\n\nHãy tạo file " + rptFileName + " trong thư mục Reports của project " +
-                    "(xem docs/Crystal-Report.md).",
+                    "Không tìm thấy file báo cáo trong thư mục output:\n" + path +
+                    "\n\nKiểm tra file .rpt được khai báo Content với CopyToOutputDirectory=PreserveNewest, sau đó Clean/Rebuild project.",
                     "Thiếu file báo cáo", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
